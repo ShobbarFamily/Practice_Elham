@@ -1,4 +1,4 @@
-#ask the user for tow number
+#ask the user for two number
 #we use float to allow for decimal numbers
 num1 = float(input("Enter the first number: "))
 num2 = float(input("Enter the second number: "))
